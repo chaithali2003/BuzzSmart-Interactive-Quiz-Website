@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Quiz</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <a href="../index.html" class="logo">BS</a>
+
+    <div class="intro-card" id="introCard">
+        <h1 class="intro-header">SPORTS</h1>
+        <div class="intro-content">
+            <img src="../images/sports.jpg" alt="Sports quiz image">
+            <div class="rules">
+                <h3>Rules:</h3>
+                <ul>
+                    <li>Each question has a 15-second time limit.</li>
+                    <li>No going back to previous questions.</li>
+                    <li>Choose the correct answer and proceed.</li>
+                </ul>
+            </div>
+            <div class="d-flex gap-3">
+                <button class="btn btn-custom" onclick="location.href='../quiz.html'">Back</button>
+                <button class="btn btn-custom" onclick="startQuiz()">Start</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card d-none" id="quizCard">
+        <div class="timer" id="timer">15</div>
+        <h2 id="question"></h2>
+        <div id="options"></div>
+        <button class="btn btn-custom mt-3 d-none" id="nextBtn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div class="card d-none" id="scoreCard">
+        <h2>Your Score</h2>
+        <div class="circle-progress">
+            <div class="circle">
+                <div class="inner-circle">
+                    <span id="scoreText">0%</span>
+                </div>
+            </div>
+        </div>
+        <button id="restartBtn" class="btn btn-custom mt-3" onclick="location.reload()">Restart</button>
+        <button id="backBtn" class="btn btn-custom mt-3" onclick="location.href='../quiz.html'">Back</button>
+    </div>
+
+    <script>
+        const questions = [
+            { q: "How many players are there in a soccer team?", options: ["9", "10", "11", "12"], answer: "11" },
+            { q: "Which country won the first FIFA World Cup?", options: ["Brazil", "Germany", "Uruguay", "Argentina"], answer: "Uruguay" },
+            { q: "Who has won the most Grand Slam titles in tennis?", options: ["Federer", "Nadal", "Djokovic", "Sampras"], answer: "Djokovic" },
+            { q: "What is the national sport of Canada?", options: ["Lacrosse", "Hockey", "Basketball", "Baseball"], answer: "Lacrosse" },
+            { q: "Who holds the record for the most Olympic gold medals?", options: ["Phelps", "Bolt", "Lewis", "Nadia"], answer: "Phelps" },
+            { q: "In which year were the first modern Olympic Games held?", options: ["1896", "1900", "1924", "1936"], answer: "1896" },
+            { q: "Which sport is known as the 'king of sports'?", options: ["Soccer", "Cricket", "Tennis", "Basketball"], answer: "Soccer" },
+            { q: "What is the standard number of holes in a golf course?", options: ["9", "12", "18", "24"], answer: "18" },
+            { q: "Who is known as the 'God of Cricket'?", options: ["Lara", "Ponting", "Tendulkar", "Kohli"], answer: "Tendulkar" },
+            { q: "Which country hosted the 2016 Summer Olympics?", options: ["China", "Brazil", "USA", "UK"], answer: "Brazil" }
+        ];
+    </script>
+</body>
+
+</html>

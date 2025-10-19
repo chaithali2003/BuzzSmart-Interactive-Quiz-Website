@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Affairs Quiz</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <a href="../index.html" class="logo">BS</a>
+
+    <div class="intro-card" id="introCard">
+        <h1 class="intro-header">CURRENT AFFAIRS</h1>
+        <div class="intro-content">
+            <img src="../images/current-affairs.jpg">
+            <div class="rules">
+                <h3>Rules:</h3>
+                <ul>
+                    <li>Each question has a 15-second time limit.</li>
+                    <li>No going back to previous questions.</li>
+                    <li>Choose the correct answer and proceed.</li>
+                </ul>
+            </div>
+            <div class="d-flex gap-3">
+                <button class="btn btn-custom" onclick="location.href='../quiz.html'">Back</button>
+                <button class="btn btn-custom" onclick="startQuiz()">Start</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card d-none" id="quizCard">
+        <div class="timer" id="timer">15</div>
+        <h2 id="question"></h2>
+        <div id="options"></div>
+        <button class="btn btn-custom mt-3 d-none" id="nextBtn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div class="card d-none" id="scoreCard">
+        <h2>Your Score</h2>
+        <div class="circle-progress">
+            <div class="circle">
+                <div class="inner-circle">
+                    <span id="scoreText">0%</span>
+                </div>
+            </div>
+        </div>
+        <button id="restartBtn" class="btn btn-custom mt-3" onclick="location.reload()">Restart</button>
+        <button id="backBtn" class="btn btn-custom mt-3" onclick="location.href='../quiz.html'">Back</button>
+    </div>
+
+    <script>
+        const questions = [
+            { q: "Who is the current Prime Minister of India?", options: ["Narendra Modi", "Rahul Gandhi", "Amit Shah", "Arvind Kejriwal"], answer: "Narendra Modi" },
+            { q: "Which country hosted the G20 Summit in 2023?", options: ["India", "USA", "China", "Germany"], answer: "India" },
+            { q: "What is the capital of the newly created union territory of Ladakh?", options: ["Leh", "Srinagar", "Kargil", "Shimla"], answer: "Leh" },
+            { q: "Which Indian city recently became the first to implement a fully electric public transport system?", options: ["Mumbai", "Delhi", "Bangalore", "Indore"], answer: "Bangalore" },
+            { q: "Which Indian film won an Oscar for Best Original Song in 2023?", options: ["RRR", "Kantara", "Pushpa", "Jawan"], answer: "RRR" },
+            { q: "Which state recently launched the 'Mukhyamantri Ladli Behna Yojana'?", options: ["Madhya Pradesh", "Uttar Pradesh", "Bihar", "Rajasthan"], answer: "Madhya Pradesh" },
+            { q: "Which space agency launched the Chandrayaan-3 mission?", options: ["NASA", "ISRO", "SpaceX", "ESA"], answer: "ISRO" },
+            { q: "What is the theme of World Environment Day 2024?", options: ["Restore Our Earth", "Only One Earth", "Beat Plastic Pollution", "Clean Energy Future"], answer: "Beat Plastic Pollution" },
+            { q: "Who is the current President of the United States?", options: ["Joe Biden", "Donald Trump", "Barack Obama", "George Bush"], answer: "Joe Biden" },
+            { q: "Which Indian cricketer recently became the highest run-scorer in T20 internationals?", options: ["Virat Kohli", "Rohit Sharma", "KL Rahul", "Suryakumar Yadav"], answer: "Virat Kohli" }
+        ];
+    </script>
+</body>
+
+</html>

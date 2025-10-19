@@ -7,7 +7,7 @@
 ## 🚀 Features
 
 - 🏠 **Homepage:** Attractive layout with logo, tagline, and navigation.
-- 📚 **Category Selection:** Choose from multiple quiz topics such as History, Sports, Technology, Science, and Mathematics.
+- 📚 **Category Selection:** Choose from multiple quiz topics such as History, Sports, Technology, Science, Mathematics, etc.
 - ⚙️ **Quiz Rules Interface:** Displays instructions before the quiz starts.
 - ⏱️ **Timed Questions:** Each question includes a countdown timer.
 - 💡 **Interactive UI:** Immediate feedback for correct and incorrect answers.

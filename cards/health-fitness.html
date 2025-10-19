@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Fitness Quiz</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <a href="../index.html" class="logo">BS</a>
+
+    <div class="intro-card" id="introCard">
+        <h1 class="intro-header">HEALTH & FITNESS</h1>
+        <div class="intro-content">
+            <img src="../images/health-fitness.jpg">
+            <div class="rules">
+                <h3>Rules:</h3>
+                <ul>
+                    <li>Each question has a 15-second time limit.</li>
+                    <li>No going back to previous questions.</li>
+                    <li>Choose the correct answer and proceed.</li>
+                </ul>
+            </div>
+            <div class="d-flex gap-3">
+                <button class="btn btn-custom" onclick="location.href='../quiz.html'">Back</button>
+                <button class="btn btn-custom" onclick="startQuiz()">Start</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card d-none" id="quizCard">
+        <div class="timer" id="timer">15</div>
+        <h2 id="question"></h2>
+        <div id="options"></div>
+        <button class="btn btn-custom mt-3 d-none" id="nextBtn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div class="card d-none" id="scoreCard">
+        <h2>Your Score</h2>
+        <div class="circle-progress">
+            <div class="circle">
+                <div class="inner-circle">
+                    <span id="scoreText">0%</span>
+                </div>
+            </div>
+        </div>
+        <button id="restartBtn" class="btn btn-custom mt-3" onclick="location.reload()">Restart</button>
+        <button id="backBtn" class="btn btn-custom mt-3" onclick="location.href='../quiz.html'">Back</button>
+    </div>
+
+    <script>
+        const questions = [
+            { q: "What is the recommended daily water intake for an average adult?", options: ["1 liter", "2 liters", "3 liters", "4 liters"], answer: "2 liters" },
+            { q: "Which vitamin is essential for strong bones?", options: ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"], answer: "Vitamin D" },
+            { q: "Which exercise is best for strengthening the core?", options: ["Squats", "Push-ups", "Plank", "Lunges"], answer: "Plank" },
+            { q: "Which of the following is a good source of protein?", options: ["Rice", "Chicken", "Olive Oil", "Apple"], answer: "Chicken" },
+            { q: "Which organ is primarily responsible for detoxifying the body?", options: ["Heart", "Lungs", "Liver", "Kidneys"], answer: "Liver" },
+            { q: "Which type of fat is considered healthy?", options: ["Trans fat", "Saturated fat", "Unsaturated fat", "Hydrogenated fat"], answer: "Unsaturated fat" },
+            { q: "Which of these exercises is best for cardiovascular health?", options: ["Yoga", "Jump rope", "Weightlifting", "Pilates"], answer: "Jump rope" },
+            { q: "What is the primary benefit of fiber in the diet?", options: ["Builds muscles", "Improves digestion", "Boosts energy", "Strengthens bones"], answer: "Improves digestion" },
+            { q: "Which mineral is essential for carrying oxygen in the blood?", options: ["Calcium", "Iron", "Potassium", "Magnesium"], answer: "Iron" },
+            { q: "Which activity is best for improving flexibility?", options: ["Running", "Yoga", "Cycling", "Weightlifting"], answer: "Yoga" }
+        ];
+    </script>
+</body>
+
+</html>
